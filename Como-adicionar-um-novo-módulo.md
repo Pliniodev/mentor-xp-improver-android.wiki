@@ -30,3 +30,10 @@
 - Adicione um src/main/kotlin
 <img width="368" alt="image" src="https://github.com/user-attachments/assets/d1305c37-4bc8-47ee-bb31-7a43eae93018" />
 
+- dentro da pasta kotlin adicione os packages dessa forma 
+<img width="368" alt="image" src="https://github.com/user-attachments/assets/9ca970ee-32aa-42e5-91b6-41cd20cc080c" />
+
+- o resultado deve ser como esse
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/1c4db8c2-56cc-4a30-860d-17129faf8ce4" />
+
+Fim
