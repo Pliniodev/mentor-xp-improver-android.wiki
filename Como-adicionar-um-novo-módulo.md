@@ -2,6 +2,9 @@
 
 ⚠️ Para modulos feature vc pode usar o comando `make create-module name=nomeDoModulo` 
 
+
+## Adicionando o modulo sem usar o comando do make
+
 - Botao direito no diretório que deseja adicionar o novo modulo
 <img width="580" alt="image" src="https://github.com/user-attachments/assets/7767b988-e568-4d2c-bca7-91bdc0a43046" />
 
@@ -14,4 +17,16 @@
 -adicione o caminho para o seu modulo no arquivo includes.gradle.kts
 <img width="853" alt="image" src="https://github.com/user-attachments/assets/c9a60f4b-3112-4fd9-b392-01d46728a5af" />
 
-- sync
+- corrija no arquivo build.gradle.kts do seu novo modulo o namespace com o nome do seu modulo
+<img width="558" alt="image" src="https://github.com/user-attachments/assets/01c51ff9-b86d-4834-8da3-358bed48ac73" />
+
+- SYNC
+
+## Pronto o módulo está criado agora vamos adicionar as pastas
+
+- botao direito no seu modulo, e crie um diretório
+<img width="645" alt="image" src="https://github.com/user-attachments/assets/7af1fa41-9ab3-46f1-9bd1-8cd035a40d00" />
+
+- Adicione um src/main/kotlin
+<img width="368" alt="image" src="https://github.com/user-attachments/assets/d1305c37-4bc8-47ee-bb31-7a43eae93018" />
+
