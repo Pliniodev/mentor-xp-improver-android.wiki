@@ -11,7 +11,7 @@
 - adicione o nome do seu novo modulo
 <img width="357" alt="image" src="https://github.com/user-attachments/assets/680f1546-61e7-4d50-87f4-f47784c44616" />
 
-- copie o arquivo build.gradle do modulo :features:dogs
+- copie o arquivo build.gradle do modulo :features:dogs e cole no novoModulo
 <img width="195" alt="image" src="https://github.com/user-attachments/assets/f10646ea-adf8-46d8-9866-f572ec6721bf" />
 
 -adicione o caminho para o seu modulo no arquivo includes.gradle.kts
