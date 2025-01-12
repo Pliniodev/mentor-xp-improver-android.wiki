@@ -8,7 +8,7 @@
 - Botao direito no diretório que deseja adicionar o novo modulo
 <img width="580" alt="image" src="https://github.com/user-attachments/assets/7767b988-e568-4d2c-bca7-91bdc0a43046" />
 
-- adicione o nome do seu novo modulo
+- adicione o nome do seu novo modulo ( sempre que aparecer escrito como "seu" vc deve colocar o nome que preferir ao arquivo citado)
 <img width="357" alt="image" src="https://github.com/user-attachments/assets/680f1546-61e7-4d50-87f4-f47784c44616" />
 
 - copie o arquivo build.gradle do modulo :features:dogs e cole no novoModulo
